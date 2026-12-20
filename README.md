@@ -1,132 +1,52 @@
-# 👋 Hey, I'm Shiv Singh!
+# Hi, I'm Shiv Singh
 
-<div align="right">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=shivsinghcse.shivsinghcse&left_color=black&right_color=blue" />
-</div>
+**Software engineer focused on frontend: React, JavaScript and TypeScript.**
+I build responsive, accessible interfaces and I'm growing toward full-stack work.
 
-<div align="center">
+<!-- TODO: add one concrete line, e.g. "At <Company> I built X, which Y." -->
 
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=30&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&height=70&lines=Software+Engineer;Frontend+Developer;React+%26+JavaScript+Enthusiast;Always+Learning+%26+Building" />
-
-  <h3>💻 Software Engineer | Frontend Developer | Lifelong Learner</h3>
-
-  <p>
-    Passionate about building intuitive user interfaces, solving problems,
-    and exploring technologies that power the modern web.
-  </p>
-
-  <a href="https://github.com/shivsinghcse">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/shivsingh98/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:shivsinghcse@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-
-</div>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shivsinghcse)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shivsingh98/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shivsinghcse@gmail.com)
 
 ---
 
-## 🚀 About Me
+## What I'm working on now
 
-- 💼 Software Engineer with a frontend development background.
-- ⚛️ Interested in building scalable and responsive web applications.
-- 🌱 Currently strengthening my skills in **JavaScript, React, DSA, and Java**.
-- 🔭 Exploring backend development and full-stack technologies.
-- 💬 Happy to discuss **React, JavaScript, Node.js, Firebase, and Web Development**.
-- 🎯 Focused on continuous learning, problem-solving, and building meaningful projects.
-- ⚡ Fun fact: Game of Thrones Night's Watch cloaks are made from IKEA rugs!
+- Strengthening **data structures and algorithms** and **Java**
+- Going deeper on **React** patterns and performance
+- Building backend skills with **Node.js, Express and Firebase**
 
----
+## Featured projects
 
-## 🛠️ Tech Stack & Tools
+| Project | What it is | Stack |
+|---|---|---|
+| [**Veyra**](https://github.com/shivsinghcse/Veyra) | <!-- TODO: one sentence on what it does and who it's for --> | <!-- e.g. React, Firebase --> |
+| <!-- TODO: project 2 --> | | |
+| <!-- TODO: project 3 --> | | |
 
-### Frontend Development
+> Tip: for each project, add a screenshot or GIF, a live demo link, and one line on a problem you solved.
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,javascript,typescript,react,redux,bootstrap,tailwind" />
-</div>
+## Tech stack
 
-### Backend & Database
+**Frontend:** HTML, CSS, JavaScript, TypeScript, React, Redux, Bootstrap, Tailwind CSS
+**Backend and data:** Node.js, Express, Firebase, MongoDB, MySQL
+**Languages and tools:** Java, Git, GitHub, VS Code, Figma, Postman
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,firebase,mongodb,mysql" />
-</div>
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,redux,bootstrap,tailwind,nodejs,express,firebase,mongodb,mysql,java,git,figma,postman" alt="Tech stack icons" />
+</p>
 
-### Programming & Developer Tools
+## GitHub stats
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=java,git,github,vscode,figma,postman" />
-</div>
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=shivsinghcse&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivsinghcse&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+</p>
 
----
+## Get in touch
 
-## 📌 Featured Projects
+Open to frontend and full-stack roles, and happy to talk React, JavaScript, Node.js, Firebase or web development.
+Reach me at [shivsinghcse@gmail.com](mailto:shivsinghcse@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/shivsingh98/).
 
-<div align="center">
-
-  <a href="https://github.com/shivsinghcse">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=shivsinghcse&repo=Veyra&theme=tokyonight&hide_border=true" />
-  </a>
-
-  <p>
-    Explore my GitHub repositories for more projects, experiments, and learning resources.
-  </p>
-
-</div>
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=shivsinghcse&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-  <img width="49%" src="https://streak-stats.demolab.com?user=shivsinghcse&theme=tokyonight&hide_border=true" />
-
-  <br/><br/>
-
-  <img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivsinghcse&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-
-</div>
-
----
-
-## 🐍 Contribution Activity
-
-<div align="center">
-
-  <img src="https://raw.githubusercontent.com/shivsinghcse/shivsinghcse/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
-
-</div>
-
----
-
-## 🤝 Let's Connect!
-
-<div align="center">
-
-  <h3>Have an idea, opportunity, or interesting project?</h3>
-
-  <p>I'm always open to connecting, learning, and collaborating with fellow developers.</p>
-
-  <a href="mailto:shivsinghcse@gmail.com">
-    <img src="https://img.shields.io/badge/Let's_Talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-
-  <a href="https://www.linkedin.com/in/shivsingh98/">
-    <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-
-  <br/><br/>
-
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Thanks+for+visiting!+%F0%9F%99%8C;Keep+Learning.+Keep+Building.+%F0%9F%9A%80" />
-
-  <br/>
-
-  **⭐ If you like my work, consider following me!**
-
-</div>
+<sub>Fun fact: the Night's Watch cloaks in Game of Thrones were made from IKEA rugs.</sub>
